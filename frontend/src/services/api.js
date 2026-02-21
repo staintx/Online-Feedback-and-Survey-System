@@ -48,4 +48,12 @@ export default {
     // Use apiClient instead of axios
     return apiClient.post("/surveys/answer", payload);
   },
+  
+  getAllUsers() {
+    return apiClient.get("/user/all");
+  },
+  
+  shareSurvey(id, userIds) {
+    return apiClient.post(`/surveys/${id}/share`, { userIds });
+  },
 };
